@@ -1,0 +1,1 @@
+Demo 2: Use Gemini to summarize a webpage (150-200 chars).
